@@ -1,0 +1,22 @@
+name: AP-Teams
+version: '${project.version}'
+main: net.anarchyphase.plugin.APTeamsPlugin
+api-version: '1.21'
+folia-supported: true
+description: Teams for AP
+depend: [packetevents]
+softdepend: [TAB, floodgate]
+commands:
+  team:
+    description: make or manage teams
+    usage: /team [create|invite|accept|deny|leave|kick|transfer|disband|color|info|chat|help]
+    permission: ap.teams
+  tc:
+    description: Team chat - /tc <message>, or /tc to toggle
+    usage: /tc [message]
+    aliases: [teamchat]
+    permission: ap.teams
+permissions:
+  ap.teams:
+    description: Use teams
+    default: true

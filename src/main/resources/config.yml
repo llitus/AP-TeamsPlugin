@@ -1,0 +1,6 @@
+team:
+  max-members: 10
+  lifetime-hours: 12
+
+invites:
+  expire-seconds: 60
